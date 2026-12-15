@@ -39,12 +39,12 @@
         <nav aria-label="Navigation principale">
             <div class="brand"><span class="blink">></span> yanis.vedeau@sisr:~#</div>
             <ul>
-                <li><a href="#presentation"><span class="cmd-num">01.</span> ./whoami</a></li>
-                <li><a href="#competences"><span class="cmd-num">02.</span> ./skills</a></li>
-                <li><a href="#stage"><span class="cmd-num">03.</span> ./stage_sdis17</a></li>
-                <li><a href="#tableau-synthese"><span class="cmd-num">04.</span> ./grille_e5</a></li>
-                <li><a href="#engagements"><span class="cmd-num">05.</span> ./engagements</a></li>
-                <li><a href="#contact"><span class="cmd-num">06.</span> ./contact</a></li>
+                <li><a href="#presentation">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#stage">Stage SDIS 17</a></li>
+                <li><a href="#tableau-synthese">Grille E5</a></li>
+                <li><a href="#engagements">Engagements</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
             <button type="button" id="sound-toggle" class="sound-toggle" aria-pressed="false" aria-label="Activer les effets sonores">🔇 SON: OFF</button>
         </nav>
@@ -60,14 +60,18 @@
             </div>
             <div class="card-body">
                 <p class="prompt">$ cat whoami.txt</p>
-                <h1>USER: <span class="neon-text">Yanis Vedeau</span></h1>
-                <p class="role">[STATUS] : Étudiant @ BTS SIO SISR (Lycée Merleau-Ponty - Rochefort)</p>
-                <p class="role">[PROFIL] : Administrateur Systèmes &amp; Réseaux | Sapeur-Pompier Volontaire &amp; BNSSA</p>
+                <h1><span class="neon-text">Yanis Vedeau</span></h1>
+                <p class="role">Étudiant en BTS SIO option SISR — Lycée Merleau-Ponty, Rochefort</p>
+                <p class="role">Futur administrateur systèmes &amp; réseaux · Sapeur-pompier volontaire · BNSSA</p>
                 <div class="console-box">
                     <p>> Spécialisé dans l'infrastructure réseau (VLANs, Switchs Aruba/Alcatel, Fluke), le déploiement
                         système (WDS/AD, NinjaOne RMM) et l'administration de bases de données (SQL/DBeaver, SIG).</p>
                     <p>> Rigueur, réactivité et sang-froid forgés par un engagement opérationnel au SDIS 17 (SPV &amp;
                         Nageur Sauveteur).</p>
+                </div>
+                <div class="hero-cta">
+                    <a class="cta cta-primary" href="#stage">Voir mes réalisations</a>
+                    <a class="cta" href="#contact">Me contacter</a>
                 </div>
             </div>
         </section>
@@ -81,7 +85,7 @@
             </div>
             <div class="card-body">
                 <p class="prompt">$ ./get_capabilities.py</p>
-                <h2>COMPÉTENCES_TECHNIQUES EMPLOYÉES</h2>
+                <h2>Compétences techniques</h2>
 
                 <div class="grid-skills">
                     <div class="skill-box">
@@ -128,7 +132,7 @@
                 <p class="prompt">$ ./load_stage_details.sh --target=SDIS17_NUMERIQUE --duration=6_WEEKS</p>
 
                 <div class="stage-title-wrapper">
-                    <h2>STAGE_1ÈRE_ANNÉE <span class="tag">[05/2026 - 06/2026]</span></h2>
+                    <h2>Stage de 1ère année <span class="tag">05/2026 - 06/2026</span></h2>
                     <div class="sdis-badge">
                         <span class="pulse-dot"></span> ORGANISATION: SDIS 17 (Groupement Numérique &amp; Transmissions)
                     </div>
@@ -390,7 +394,7 @@
             </div>
             <div class="card-body">
                 <p class="prompt">$ cat tableau_de_synthese.csv</p>
-                <h2>TABLEAU DE SYNTHÈSE DES COMPÉTENCES (ÉPREUVE E5)</h2>
+                <h2>Tableau de synthèse des compétences (épreuve E5)</h2>
 
                 <!-- BARRE D'ACTION (Téléchargement + Recherche) -->
                 <div class="download-container">
@@ -498,7 +502,7 @@
             </div>
             <div class="card-body">
                 <p class="prompt">$ ./get_background.sh</p>
-                <h2>ENGAGEMENTS &amp; EXPÉRIENCES</h2>
+                <h2>Engagements &amp; expériences</h2>
 
                 <div class="grid-stage">
                     <div class="node-card">
@@ -541,12 +545,11 @@
             </div>
             <div class="card-body">
                 <p class="prompt">$ ./ping_host.sh --user="Yanis Vedeau"</p>
-                <h2>ME_CONTACTER</h2>
+                <h2>Me contacter</h2>
                 <div class="contact-grid">
-                    <p>📧 EMAIL : <a href="mailto:yanis.vedeau@outlook.fr">yanis.vedeau@outlook.fr</a></p>
-                    <p>📞 PHONE : 06 04 10 64 97</p>
-                    <p>📍 LOCATION : St-Agnant (17) | Permis B</p>
-                    <p>🐙 GITHUB : <a href="https://github.com/yanisvedeau-lgtm"
+                    <p>📧 Email : <a href="mailto:yanis.vedeau@outlook.fr">yanis.vedeau@outlook.fr</a></p>
+                    <p>🚗 PERMIS : Permis B</p>
+                    <p>🐙 GitHub : <a href="https://github.com/yanisvedeau-lgtm"
                             target="_blank" rel="noopener noreferrer">github.com/yanisvedeau-lgtm</a></p>
                 </div>
             </div>
@@ -554,7 +557,7 @@
     </main>
 
     <footer>
-        <p>SYSTEM_STATUS: ONLINE // YANIS VEDEAU PORTFOLIO SISR 2026 // ALL RIGHTS RESERVED</p>
+        <p>© 2026 Yanis Vedeau — Portfolio BTS SIO SISR</p>
     </footer>
 
     <script src="script.js"></script>
