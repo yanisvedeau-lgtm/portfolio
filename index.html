@@ -5,31 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yanis Vedeau // Portfolio BTS SIO SISR</title>
+    <meta name="description" content="Portfolio de Yanis Vedeau, étudiant en BTS SIO option SISR : stage au SDIS 17, réseaux, systèmes et administration.">
+    <meta name="theme-color" content="#0a0e14">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Yanis Vedeau // Portfolio BTS SIO SISR">
+    <meta property="og:description" content="Étudiant en BTS SIO option SISR : stage au SDIS 17, réseaux, systèmes et administration.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a0e14'/%3E%3Ctext x='8' y='44' font-family='monospace' font-size='34' font-weight='700' fill='%2300ff66'%3E%26gt;_%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&amp;display=swap" rel="stylesheet">
 </head>
 
 <body>
 
+    <a href="#main" class="skip-link">Aller au contenu</a>
     <div class="overlay"></div>
 
     <!-- MODALE CYBERPUNK AVEC FLÈCHES INTERACTIVES -->
-    <div id="image-modal" class="modal">
-        <span class="modal-close" id="modal-close">&times;</span>
+    <div id="image-modal" class="modal" role="dialog" aria-modal="true" aria-label="Aperçu de l'image">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fermer l'aperçu">&times;</button>
 
         <div class="modal-container">
-            <button class="nav-btn prev-btn" id="prev-btn">&#9668;</button>
+            <button type="button" class="nav-btn prev-btn" id="prev-btn" aria-label="Image précédente">&#9668;</button>
             <img class="modal-content" id="modal-img" alt="Aperçu">
-            <button class="nav-btn next-btn" id="next-btn">&#9658;</button>
+            <button type="button" class="nav-btn next-btn" id="next-btn" aria-label="Image suivante">&#9658;</button>
         </div>
 
         <div id="modal-caption"></div>
     </div>
 
     <header>
-        <nav>
+        <nav aria-label="Navigation principale">
             <div class="brand"><span class="blink">></span> yanis.vedeau@sisr:~#</div>
             <ul>
                 <li><a href="#presentation"><span class="cmd-num">01.</span> ./whoami</a></li>
@@ -39,10 +46,11 @@
                 <li><a href="#engagements"><span class="cmd-num">05.</span> ./engagements</a></li>
                 <li><a href="#contact"><span class="cmd-num">06.</span> ./contact</a></li>
             </ul>
+            <button type="button" id="sound-toggle" class="sound-toggle" aria-pressed="false" aria-label="Activer les effets sonores">🔇 SON: OFF</button>
         </nav>
     </header>
 
-    <main>
+    <main id="main">
         <section id="presentation" class="terminal-card">
             <div class="card-header">
                 <span class="dot red"></span>
@@ -54,11 +62,11 @@
                 <p class="prompt">$ cat whoami.txt</p>
                 <h1>USER: <span class="neon-text">Yanis Vedeau</span></h1>
                 <p class="role">[STATUS] : Étudiant @ BTS SIO SISR (Lycée Merleau-Ponty - Rochefort)</p>
-                <p class="role">[PROFIL] : Administrateur Systèmes & Réseaux | Sapeur-Pompier Volontaire & BNSSA</p>
+                <p class="role">[PROFIL] : Administrateur Systèmes &amp; Réseaux | Sapeur-Pompier Volontaire &amp; BNSSA</p>
                 <div class="console-box">
                     <p>> Spécialisé dans l'infrastructure réseau (VLANs, Switchs Aruba/Alcatel, Fluke), le déploiement
                         système (WDS/AD, NinjaOne RMM) et l'administration de bases de données (SQL/DBeaver, SIG).</p>
-                    <p>> Rigueur, réactivité et sang-froid forgés par un engagement opérationnel au SDIS 17 (SPV &
+                    <p>> Rigueur, réactivité et sang-froid forgés par un engagement opérationnel au SDIS 17 (SPV &amp;
                         Nageur Sauveteur).</p>
                 </div>
             </div>
@@ -77,32 +85,32 @@
 
                 <div class="grid-skills">
                     <div class="skill-box">
-                        <div class="skill-title">🌐 NETWORK & INFRA</div>
+                        <div class="skill-title">🌐 NETWORK &amp; INFRA</div>
                         <ul>
-                            <li>Switchs Aruba 6000 & Alcatel-Lucent (VLANs, Trunk, MobaXterm)</li>
-                            <li>Procédure Password Recovery & Reconditionnement</li>
-                            <li>Câblage RJ45 T568B, baies & recettage Fluke MicroScanner</li>
+                            <li>Switchs Aruba 6000 &amp; Alcatel-Lucent (VLANs, Trunk, MobaXterm)</li>
+                            <li>Procédure Password Recovery &amp; Reconditionnement</li>
+                            <li>Câblage RJ45 T568B, baies &amp; recettage Fluke MicroScanner</li>
                             <li>Systèmes embarqués (BER, radios, antennes, caméras points hauts)</li>
                         </ul>
                     </div>
 
                     <div class="skill-box">
-                        <div class="skill-title">🖥️ SYSTEMS, DATA & RMM</div>
+                        <div class="skill-title">🖥️ SYSTEMS, DATA &amp; RMM</div>
                         <ul>
-                            <li>Windows Server, Active Directory, GPO & Serveur WDS</li>
-                            <li>RMM NinjaOne (Supervision & télédistribution automatisée)</li>
-                            <li>Bases de données SQL, requêtage & dédoublonnage (DBeaver)</li>
+                            <li>Windows Server, Active Directory, GPO &amp; Serveur WDS</li>
+                            <li>RMM NinjaOne (Supervision &amp; télédistribution automatisée)</li>
+                            <li>Bases de données SQL, requêtage &amp; dédoublonnage (DBeaver)</li>
                             <li>SIG (Systèmes d'Information Géographique / MyStart)</li>
                         </ul>
                     </div>
 
                     <div class="skill-box">
-                        <div class="skill-title">🛠️ DEV & ENVIRONMENT</div>
+                        <div class="skill-title">🛠️ DEV &amp; ENVIRONMENT</div>
                         <ul>
-                            <li><strong>Git & GitHub</strong> (Versionning, Workflow Fork & Pull Request)</li>
+                            <li><strong>Git &amp; GitHub</strong> (Versioning, Workflow Fork &amp; Pull Request)</li>
                             <li><strong>VS Code / IDE</strong> (Édition HTML/CSS, scripts d'automatisation)</li>
                             <li><strong>MobaXterm / CLI</strong> (Administration distante SSH, Console)</li>
-                            <li><strong>Support & Ticketing</strong> (Gestion des incidents & suivi de parc)</li>
+                            <li><strong>Support &amp; Ticketing</strong> (Gestion des incidents &amp; suivi de parc)</li>
                         </ul>
                     </div>
                 </div>
@@ -122,7 +130,7 @@
                 <div class="stage-title-wrapper">
                     <h2>STAGE_1ÈRE_ANNÉE <span class="tag">[05/2026 - 06/2026]</span></h2>
                     <div class="sdis-badge">
-                        <span class="pulse-dot"></span> ORGANISATION: SDIS 17 (Groupement Numérique & Transmissions)
+                        <span class="pulse-dot"></span> ORGANISATION: SDIS 17 (Groupement Numérique &amp; Transmissions)
                     </div>
                 </div>
 
@@ -130,7 +138,7 @@
                     <div class="node-card highlight-border">
                         <div class="node-header">
                             <span class="icon">💻</span>
-                            <span>[S1] WDS, RMM NinjaOne & Postes</span>
+                            <span>[S1] WDS, RMM NinjaOne &amp; Postes</span>
                         </div>
                         <div class="tech-tags">
                             <span class="tech-badge">WDS</span>
@@ -152,7 +160,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_2946.jpg" alt="Atelier de préparation des postes"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Atelier de préparation des postes</span>
                             </div>
@@ -160,7 +168,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_2992.jpg" alt="Sélection des applications MDT"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Sélection des applications MDT</span>
                             </div>
@@ -168,7 +176,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_2995.jpg" alt="Procédure de changement d'IP"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Changement d'IP</span>
                             </div>
@@ -178,7 +186,7 @@
                     <div class="node-card highlight-border">
                         <div class="node-header">
                             <span class="icon">🔌</span>
-                            <span>[S2] Projet NexSIS & Câblage Fluke</span>
+                            <span>[S2] Projet NexSIS &amp; Câblage Fluke</span>
                         </div>
                         <div class="tech-tags">
                             <span class="tech-badge">NexSIS</span>
@@ -189,10 +197,10 @@
                             <li><strong>Chantier câblage (CIS Villeneuve) :</strong> Perçage, tirage de 10 liaisons
                                 réseau et
                                 raccordement sur noyaux blindés à la norme T568B.</li>
-                            <li><strong>Repérage & Brassage :</strong> Intégration sur bandeau Pouyet et affectation des
+                            <li><strong>Repérage &amp; Brassage :</strong> Intégration sur bandeau Pouyet et affectation des
                                 ports
                                 (PC NexSIS, imprimante d'alerte, boîtier Sysbox).</li>
-                            <li><strong>Recette & Qualification :</strong> Test de continuité Wiremap et mesure de
+                            <li><strong>Recette &amp; Qualification :</strong> Test de continuité Wiremap et mesure de
                                 longueur
                                 (15.6m) validés au Fluke MicroScanner².</li>
                         </ul>
@@ -201,21 +209,21 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_3050.jpg" alt="Raccordement noyau RJ45 T568B"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Sertissage T568B</span>
                             </div>
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_3069.jpg" alt="Faisceau de câbles réseau avant brassage"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Brassage Baie NexSIS</span>
                             </div>
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_3080.jpg" alt="Recette Fluke MicroScanner à 15.6m"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Recette Fluke (15.6m)</span>
                             </div>
@@ -245,14 +253,14 @@
                         <div class="media-grid">
                             <div class="media-preview">
                                 <div class="img-container">
-                                    <img src="assets/images/IMG_3143.jpg" alt="Switchs Aruba 6000" class="zoomable-img">
+                                    <img src="assets/images/IMG_3143.jpg" alt="Switchs Aruba 6000" class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Switchs Aruba 6000</span>
                             </div>
 
                             <div class="media-preview">
                                 <div class="img-container">
-                                    <img src="assets/images/IMG_3142.jpg" alt="Console MobaXterm" class="zoomable-img">
+                                    <img src="assets/images/IMG_3142.jpg" alt="Console MobaXterm" class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Console MobaXterm</span>
                             </div>
@@ -260,7 +268,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_3140.jpg" alt="Poste de travail &amp; Procédure"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Procédure &amp; Workspace</span>
                             </div>
@@ -280,11 +288,11 @@
                         <ul>
                             <li><strong>Paramétrage Logiciel :</strong> Configuration de la diffusion sonore via
                                 l'interface Web (activation, gestion des messages audio, planification et tests de
-                                diffusion)[cite: 5].</li>
+                                diffusion).</li>
                             <li><strong>Intervention Matérielle :</strong> Assemblage, câblage et maintenance interne
-                                des boîtiers SysBox en atelier[cite: 6].</li>
+                                des boîtiers SysBox en atelier.</li>
                             <li><strong>Intégration &amp; Façade :</strong> Fixation et raccordement des panneaux avant,
-                                vérification des connectiques et des voyants d'alerte[cite: 7].</li>
+                                vérification des connectiques et des voyants d'alerte.</li>
                         </ul>
 
                         <!-- GRILLE D'IMAGES POUR SEMAINE 4 -->
@@ -292,7 +300,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_3272.jpg" alt="Paramétrage interface Web SysBox"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Interface SysBox</span>
                             </div>
@@ -300,7 +308,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_3278.jpg" alt="Vue interne du boîtier SysBox"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Câblage interne</span>
                             </div>
@@ -308,7 +316,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/IMG_3279.jpg" alt="Façade et montage SysBox"
-                                        class="zoomable-img">
+                                        class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Montage façade</span>
                             </div>
@@ -318,7 +326,7 @@
                     <div class="node-card highlight-border">
                         <div class="node-header">
                             <span class="icon">🛰️</span>
-                            <span>[S5] Systèmes Embarqués & Alcatel</span>
+                            <span>[S5] Systèmes Embarqués &amp; Alcatel</span>
                         </div>
                         <div class="tech-tags">
                             <span class="tech-badge">BER / Radios</span>
@@ -340,7 +348,7 @@
                             <div class="media-preview">
                                 <div class="img-container">
                                     <img src="assets/images/PROCEDURE_PASSWORD_RECOVERY.jpg"
-                                        alt="Procédure Password Recovery Alcatel" class="zoomable-img">
+                                        alt="Procédure Password Recovery Alcatel" class="zoomable-img" loading="lazy" decoding="async">
                                 </div>
                                 <span class="media-caption">Password Recovery Alcatel</span>
                             </div>
@@ -350,7 +358,7 @@
                     <div class="node-card highlight-border">
                         <div class="node-header">
                             <span class="icon">🗄️</span>
-                            <span>[S6] Mises à jour, BDD SQL & SIG</span>
+                            <span>[S6] Mises à jour, BDD SQL &amp; SIG</span>
                         </div>
                         <div class="tech-tags">
                             <span class="tech-badge">Firmware Aruba</span>
@@ -358,7 +366,7 @@
                             <span class="tech-badge">SIG / MyStart</span>
                         </div>
                         <ul>
-                            <li><strong>Maintenance réseau & dépose :</strong> Mises à jour de firmware sur 6 switchs
+                            <li><strong>Maintenance réseau &amp; dépose :</strong> Mises à jour de firmware sur 6 switchs
                                 Aruba
                                 6000CX (48p) et retrait d'anciennes antennes bips et switchs obsolètes.</li>
                             <li><strong>Analyse BDD (DBeaver) :</strong> Étude de la structure des tables RH/Ops,
@@ -391,13 +399,14 @@
                         download>[DOWNLOAD_E5_GRID]</a>
                     <div class="search-box">
                         <span class="search-icon">🔍</span>
-                        <input type="text" id="filter-input-excel" placeholder="Filtrer les réalisations / cc">
+                        <input type="search" class="cyber-filter-input" id="filter-input-excel" placeholder="Filtrer les réalisations" aria-label="Filtrer les réalisations du tableau">
                     </div>
                 </div>
 
                 <!-- TABLEAU EXCEL -->
                 <div class="excel-wrapper">
                     <table class="excel-table">
+                        <caption class="sr-only">Tableau de synthèse des compétences mises en œuvre (épreuve E5)</caption>
                         <thead>
                             <tr>
                                 <th class="excel-diagonal">
@@ -405,13 +414,13 @@
                                     <span class="diag-bottom">Réalisations professionnelles<br><i>(intitulé et
                                             productions)</i></span>
                                 </th>
-                                <th class="v-header"><span>Période</span></th>
-                                <th class="v-header"><span>Gérer le patrimoine informatique</span></th>
-                                <th class="v-header"><span>Répondre aux incidents &amp; demandes</span></th>
-                                <th class="v-header"><span>Développer la présence en ligne</span></th>
-                                <th class="v-header"><span>Travailler en mode projet</span></th>
-                                <th class="v-header"><span>Mettre à disposition un service</span></th>
-                                <th class="v-header"><span>Organiser son dev. professionnel</span></th>
+                                <th class="v-header" scope="col"><span>Période</span></th>
+                                <th class="v-header" scope="col"><span>Gérer le patrimoine informatique</span></th>
+                                <th class="v-header" scope="col"><span>Répondre aux incidents &amp; demandes</span></th>
+                                <th class="v-header" scope="col"><span>Développer la présence en ligne</span></th>
+                                <th class="v-header" scope="col"><span>Travailler en mode projet</span></th>
+                                <th class="v-header" scope="col"><span>Mettre à disposition un service</span></th>
+                                <th class="v-header" scope="col"><span>Organiser son dev. professionnel</span></th>
                             </tr>
                         </thead>
                         <tbody>
@@ -420,7 +429,7 @@
                             </tr>
                             <tr>
                                 <td class="excel-cell-title">
-                                    Préparation de nouveau postes fixes puis installations dans différents centres de
+                                    Préparation de nouveaux postes fixes puis installations dans différents centres de
                                     secours
                                 </td>
                                 <td class="excel-date">Mai-Juin 2026</td>
@@ -489,7 +498,7 @@
             </div>
             <div class="card-body">
                 <p class="prompt">$ ./get_background.sh</p>
-                <h2>ENGAGEMENTS & EXPÉRIENCES</h2>
+                <h2>ENGAGEMENTS &amp; EXPÉRIENCES</h2>
 
                 <div class="grid-stage">
                     <div class="node-card">
@@ -511,11 +520,11 @@
                     </div>
 
                     <div class="node-card">
-                        <div class="node-header">[HONNEURS & ASSOCIATIF]</div>
+                        <div class="node-header">[HONNEURS &amp; ASSOCIATIF]</div>
                         <p class="role">Distinctions et Bénévolat</p>
                         <ul>
                             <li>Lauréat du Prix du Jeune Méritant (Ordre National du Mérite).</li>
-                            <li>Bénévoles Cashless @ Stéréo Parc (Gestion terminaux NFC).</li>
+                            <li>Bénévole Cashless @ Stéréo Parc (Gestion terminaux NFC).</li>
                             <li>Volontaire Service National Universel (SNU).</li>
                         </ul>
                     </div>
@@ -538,7 +547,7 @@
                     <p>📞 PHONE : 06 04 10 64 97</p>
                     <p>📍 LOCATION : St-Agnant (17) | Permis B</p>
                     <p>🐙 GITHUB : <a href="https://github.com/yanisvedeau-lgtm"
-                            target="_blank">github.com/yanisvedeau-lgtm</a></p>
+                            target="_blank" rel="noopener noreferrer">github.com/yanisvedeau-lgtm</a></p>
                 </div>
             </div>
         </section>
